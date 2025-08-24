@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slideshow of Love</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div id="falling-boxes"></div>
+  <main class="container">
+    <header class="header">
+      <h1 class="title">Memories in Motion</h1>
+      <p class="subtitle">Slideshow of 20 beautiful photos</p>
+    </header>
+
+    <!-- Slideshow -->
+    <section class="slideshow-card glass">
+      <div class="slideshow" id="slideshow">
+        <div class="slides" id="slides">
+          <!-- Hardcoded 20 images -->
+          <div class="slide"><img src="images/gitl1 (1).jpg" alt="girl1"></div>
+          <div class="slide"><img src="images/gitl1 (2).jpg" alt="girl2"></div>
+          <div class="slide"><img src="images/gitl1 (3).jpg" alt="girl3"></div>
+          <div class="slide"><img src="images/gitl1 (4).jpg" alt="girl4"></div>
+          <div class="slide"><img src="images/gitl1 (5).jpg" alt="girl5"></div>
+          <div class="slide"><img src="images/gitl1 (6).jpg" alt="girl6"></div>
+          <div class="slide"><img src="images/gitl1 (7).jpg" alt="girl7"></div>
+          <div class="slide"><img src="images/gitl1 (8).jpg" alt="girl8"></div>
+          <div class="slide"><img src="images/gitl1 (9).jpg" alt="girl9"></div>
+          <div class="slide"><img src="images/gitl1 (10).jpg" alt="girl10"></div>
+          <div class="slide"><img src="images/gitl1 (11).jpg" alt="girl11"></div>
+          <div class="slide"><img src="images/gitl1 (12).jpg" alt="girl12"></div>
+          <div class="slide"><img src="images/gitl1 (13).jpg" alt="girl13"></div>
+          <div class="slide"><img src="images/girl1 (14).jpg" alt="girl14"></div>
+          <div class="slide"><img src="images/gitl1 (15).jpg" alt="girl15"></div>
+          <div class="slide"><img src="images/girl1 (16).jpg" alt="girl16"></div>
+          <div class="slide"><img src="images/girl1 (17).jpg" alt="girl17"></div>
+          <div class="slide"><img src="images/gitl1 (18).jpg" alt="girl18"></div>
+          <div class="slide"><img src="images/gitl1 (19).jpg" alt="girl19"></div>
+          <div class="slide"><img src="images/gitl1 (20).jpg" alt="girl20"></div>
+        </div>
+
+        <button class="nav prev" id="prevBtn">&#10094;</button>
+        <button class="nav next" id="nextBtn">&#10095;</button>
+
+        <div class="progress"><div class="bar" id="progressBar"></div></div>
+        <div class="dots" id="dots"></div>
+      </div>
+    </section>
+   <!-- Background Video -->
+<video id="bg-video" autoplay muted loop playsinline>
+  <source src="night_changes.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+<!-- Background Music -->
+<audio id="bg-music" autoplay loop>
+  <source src="night_changes.mp3" type="audio/mpeg">
+</audio>
+
+
+
+    <!-- Love Letter -->
+    <section class="letter-card glass">
+      <h2 class="section-title">A Letter About My Love</h2>
+      <marquee behavior="scroll" direction="left" scrollamount="5" class="marquee">
+        My love, in every photo I see a thousand tiny stories. I’m grateful for each second that frames your smile. 
+        If love were a slideshow, I’d never press pause. Always yours.
+      </marquee>
+      <div class="letter-lines">
+        <div class="letter-line">My love,</div>
+        <div class="letter-line">In every photo, I see a thousand tiny stories.</div>
+        <div class="letter-line">I’m grateful for each second that frames your smile.</div>
+        <div class="letter-line">If love were a slideshow, I’d never press pause.</div>
+        <div class="letter-line">Always yours.</div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Replace <code>girl1.jpg ... girl20.jpg</code> in the <b>images/</b> folder with your photos and refresh.</p>
+    </footer>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
